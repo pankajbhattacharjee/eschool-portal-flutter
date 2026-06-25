@@ -1,0 +1,43 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return signedIn() && request.auth.uid == userId;
+    }
+
+    function isTeacher() {
+      return signedIn()
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'teacher';
+    }
+
+    match /settings/{settingId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /users/{userId} {
+      allow create: if isOwner(userId)
+        && request.resource.data.role in ['student', 'teacher'];
+      allow read: if isOwner(userId);
+      allow update: if isOwner(userId)
+        && request.resource.data.role == resource.data.role;
+      allow delete: if false;
+    }
+
+    match /uploads/{uploadId} {
+      allow read: if signedIn();
+      allow create: if isTeacher()
+        && request.resource.data.className is string
+        && request.resource.data.type in ['Homework', 'Classwork', 'Routine', 'Announcement']
+        && request.resource.data.title is string
+        && request.resource.data.description is string;
+      allow update: if isTeacher();
+      allow delete: if false;
+    }
+  }
+}

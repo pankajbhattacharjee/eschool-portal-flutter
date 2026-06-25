@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "282283237149",
+    "project_id": "school-portal-f1188",
+    "storage_bucket": "school-portal-f1188.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282283237149:android:d3dad4cda0c28819b14bf4",
+        "android_client_info": {
+          "package_name": "com.example.school_portal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "282283237149-sstb6qa0e62b158t24o1v92rs7694rrm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.school_portal",
+            "certificate_hash": "cf782b6aebed1d6a15869d252f5528c30d263181"
+          }
+        },
+        {
+          "client_id": "282283237149-vthcimf4m4ftjjkjhlss8e54bkhthqrt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCarTUAOTZP5mw1J4Lk567OQMh7jve8Sw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "282283237149-vthcimf4m4ftjjkjhlss8e54bkhthqrt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "282283237149-rddntjj2s1cq8rkmijsedu5smi3ks1l2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.schoolPortal"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282283237149:android:4b945c4750092554b14bf4",
+        "android_client_info": {
+          "package_name": "com.example.school_portal_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "282283237149-vthcimf4m4ftjjkjhlss8e54bkhthqrt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCarTUAOTZP5mw1J4Lk567OQMh7jve8Sw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "282283237149-vthcimf4m4ftjjkjhlss8e54bkhthqrt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "282283237149-rddntjj2s1cq8rkmijsedu5smi3ks1l2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.schoolPortal"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
